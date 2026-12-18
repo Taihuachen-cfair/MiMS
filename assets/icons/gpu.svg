@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Train with CUDA</title>
+  <rect width="32" height="32" rx="8" fill="#b9dfc4"/>
+  <g transform="translate(4 4)" fill="none" stroke="#273443" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="5" width="19" height="13" rx="2"/>
+    <circle cx="10" cy="11.5" r="3.5"/>
+    <path d="M17 10h2m-2 3h2M1 3h2v17m5-2v3h8v-3"/>
+  </g>
+</svg>

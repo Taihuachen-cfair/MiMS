@@ -1,0 +1,10 @@
+# Copyright (c) 2026 MiMS Contributors
+# SPDX-License-Identifier: Apache-2.0
+
+d_model: 1024
+num_layers: 10
+max_seq_len: 512
+max_epochs: 1000
+batch_size: 128
+num_batches_per_epoch: 100
+num_warmup_steps: 10000

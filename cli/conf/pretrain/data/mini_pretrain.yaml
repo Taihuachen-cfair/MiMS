@@ -1,0 +1,8 @@
+# Copyright (c) 2026 MiMS Contributors
+# SPDX-License-Identifier: Apache-2.0
+
+_target_: uni2ts.data.builder.MiniPretrainDatasetBuilder
+storage_path: data/pretrain_sample
+dataset_name: mini_pretrain
+# Keep the logical dataset longer than the pre-packing batch (128 * 2).
+weight: 2.0

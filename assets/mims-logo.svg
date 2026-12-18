@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="44" viewBox="0 0 156 44" role="img" aria-labelledby="title">
+  <title id="title">MiMS</title>
+  <style>
+    .ink { fill: #273443 }
+    .accent { fill: #a44b47 }
+    @media (prefers-color-scheme: dark) {
+      .ink { fill: #e4eaf1 }
+      .accent { fill: #eba7a2 }
+    }
+  </style>
+  <g fill="none" stroke-linecap="round" stroke-width="5">
+    <path stroke="#8094ae" d="M4 20v6m9-13v19"/>
+    <path stroke="#eba7a2" d="M22 6v31"/>
+    <path stroke="#91b89b" d="M31 15v14m9-11v7"/>
+  </g>
+  <text x="51" y="36" class="ink" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="42" letter-spacing="-1.6">MiM<tspan class="accent">S</tspan></text>
+</svg>

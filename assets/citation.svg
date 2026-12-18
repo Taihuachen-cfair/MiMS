@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="42" viewBox="0 -3 108 42">
+  <title>Citation</title>
+  <path d="M1 1H98L107 18 98 35H1L9 18Z" fill="#f8cdac" stroke="#6f7882" stroke-linejoin="round"/>
+  <g transform="translate(13 8) scale(.83)"><g stroke="#273443" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6H5a2 2 0 0 0-2 2v5h4q0 4-4 5 7 0 7-8zM21 6h-5a2 2 0 0 0-2 2v5h4q0 4-4 5 7 0 7-8z"/></g></g>
+  <text fill="#192430" x="68.0" y="23" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="15">Citation</text>
+</svg>

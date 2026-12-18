@@ -1,0 +1,30 @@
+# Modified by the MiMS contributors.
+_target_: uni2ts.model.TSFM.encoder.TSFMPretrain
+module_kwargs:
+  _target_: builtins.dict
+  d_model: ${size.d_model}
+  num_layers: ${size.num_layers}
+  patch_size: 32
+  max_seq_len: ${size.max_seq_len}
+  attn_dropout_p: 0.0
+  dropout_p: 0.0
+  scaling: true
+  gradient_checkpointing: false
+  transform_mode: bulkcal
+  bulkcal_threshold_k: 4.0
+  bulkcal_alpha: 0.5
+min_patches: 5
+min_mask_ratio: 0.15
+max_mask_ratio: 0.5
+max_dim: 128
+mask_mode: mix
+max_block_size: 4
+random_sign_flip_probability: 0.5
+loss_func:
+  _target_: uni2ts.loss.packed.PackedQuantileMAELoss
+lr: 1e-3
+weight_decay: 1e-1
+beta1: 0.9
+beta2: 0.98
+num_training_steps: ${mul:${trainer.max_epochs},${train_dataloader.num_batches_per_epoch}}
+num_warmup_steps: ${size.num_warmup_steps}

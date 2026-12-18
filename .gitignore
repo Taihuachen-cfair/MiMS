@@ -1,0 +1,31 @@
+# Local configuration and credentials
+.env
+.env.*
+
+# Local development metadata
+.agents/
+.codex/
+.vscode/
+AGENTS.md
+/MiMS-CR.pdf
+
+# Python and tooling artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Training and evaluation outputs
+outputs/
+checkpoints/
+HF_checkpoints/
+*.ckpt
+*.safetensors
+*.log
+
+# Packaging and local environments
+build/
+dist/
+*.egg-info/
+.venv/
+.venv-cuda/

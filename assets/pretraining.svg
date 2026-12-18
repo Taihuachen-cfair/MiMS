@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="42" viewBox="0 -3 136 42">
+  <title>Pretraining</title>
+  <path d="M1 1H126L135 18 126 35H1L9 18Z" fill="#b6c7ea" stroke="#6f7882" stroke-linejoin="round"/>
+  <g transform="translate(13 8) scale(.83)"><g stroke="#273443" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h3m4 0h11M3 12h11m4 0h3M3 18h5m4 0h9"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></g></g>
+  <text fill="#192430" x="82.0" y="23" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="15">Pretraining</text>
+</svg>

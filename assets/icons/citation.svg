@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Citation</title>
+  <rect width="32" height="32" rx="8" fill="#f8cdac"/>
+  <g transform="translate(4 4)" fill="none" stroke="#273443" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 6H5a2 2 0 0 0-2 2v5h4q0 4-4 5 7 0 7-8zM21 6h-5a2 2 0 0 0-2 2v5h4q0 4-4 5 7 0 7-8z"/>
+  </g>
+</svg>

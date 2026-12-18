@@ -1,0 +1,57 @@
+# Modified by the MiMS contributors.
+defaults:
+  - size: small
+  - model: mims
+  - data: mini_pretrain
+  - _self_
+
+hydra:
+  run:
+    dir: outputs/pretrain/${hydra:runtime.choices.model}/${model.mask_mode}/${run_name}
+
+run_name: ${now:%Y-%m-%d_%H-%M-%S_%f}
+seed: 0
+tf32: false
+compile: false
+ckpt_path: null
+
+trainer:
+  _target_: lightning.Trainer
+  accelerator: auto
+  strategy: auto
+  devices: 1
+  num_nodes: 1
+  precision: 32-true
+  logger:
+    _target_: lightning.pytorch.loggers.CSVLogger
+    save_dir: ${mims_output_dir:}
+  log_every_n_steps: 1
+  callbacks:
+    - _target_: lightning.pytorch.callbacks.ModelCheckpoint
+      dirpath: ${mims_output_dir:}/checkpoints
+      save_top_k: 0
+      save_last: true
+    - _target_: uni2ts.callbacks.HuggingFaceCheckpoint.HuggingFaceCheckpoint
+      dirpath: ${mims_output_dir:}/HF_checkpoints/last
+  max_epochs: ${size.max_epochs}
+  enable_progress_bar: true
+  accumulate_grad_batches: 1
+  gradient_clip_val: 1.0
+  gradient_clip_algorithm: norm
+train_dataloader:
+  _target_: uni2ts.data.loader.DataLoader
+  batch_size: ${size.batch_size}
+  batch_size_factor: 2.0
+  cycle: true
+  num_batches_per_epoch: ${size.num_batches_per_epoch}
+  shuffle: true
+  num_workers: 0
+  collate_fn:
+    _target_: uni2ts.data.loader.PackCollate
+    max_length: ${model.module_kwargs.max_seq_len}
+  pin_memory: false
+  drop_last: true
+  fill_last: false
+  worker_init_fn: null
+  prefetch_factor: 2
+  persistent_workers: false

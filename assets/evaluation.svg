@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="42" viewBox="0 -3 132 42">
+  <title>Evaluation</title>
+  <path d="M1 1H122L131 18 122 35H1L9 18Z" fill="#91b89b" stroke="#6f7882" stroke-linejoin="round"/>
+  <g transform="translate(13 8) scale(.83)"><g stroke="#273443" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M8 16v-4m5 4V6m5 10V9"/></g></g>
+  <text fill="#192430" x="80.0" y="23" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="15">Evaluation</text>
+</svg>
